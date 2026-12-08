@@ -1,3 +1,5 @@
+
+> **Déménagé** : ce site est désormais sur https://comparateur-meteo.fr/comparateur-temperatures/ (source dans fef73/lanceur-meteo). Cette page ne fait que rediriger.
 # Comparateur Températures — Prévisions Météo Multisites
 
 Application météo mono-fichier (HTML/CSS/JS, sans backend) permettant de comparer en direct les températures de plusieurs villes du monde, via l'API [Open-Meteo](https://open-meteo.com/) (gratuite, sans clé API).
